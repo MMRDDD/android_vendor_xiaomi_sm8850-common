@@ -109,9 +109,7 @@
 -->
 
 <MediaCodecs>
-    <Include href="media_codecs_google_audio.xml" />
     <Include href="media_codecs_vendor_audio.xml" />
-    <Include href="media_codecs_google_telephony.xml" />
     <Include href="media_codecs_c2_audio.xml" />
     <Include href="media_codecs_mi_c2_audio.xml" />
     <Settings>
@@ -459,5 +457,4 @@
             <Limit name="performance-point-16384x8192" value="3" />
         </MediaCodec>
     </Encoders>
-    <Include href="media_codecs_google_c2.xml" />
 </MediaCodecs>

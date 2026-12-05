@@ -582,6 +582,11 @@ KernelVersionA=${KernelVersionStr:0:1}
 KernelVersionB=${KernelVersionS%.*}
 
 function configure_zram_parameters() {
+    if [ "$(getprop ro.product.device)" = "pudding" ]; then
+        log -t ZRAM -p i "Pudding 由设备专用脚本初始化 zram0"
+        return 0
+    fi
+
     MemTotalStr=`cat /proc/meminfo | grep MemTotal`
     MemTotal=${MemTotalStr:16:8}
 

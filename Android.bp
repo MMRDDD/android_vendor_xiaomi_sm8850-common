@@ -2713,6 +2713,7 @@ cc_prebuilt_library_shared {
                 "libbase",
                 "libbinder_ndk",
                 "vendor.qti.qspmhal-V1-ndk",
+                "vendor.qti.snapdragonServices-V2-ndk",
                 "libqspm-mem-utils-vendor",
                 "libdl",
                 "libz",
@@ -7261,6 +7262,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libllvm-qcom.so",
             ],
             shared_libs: [
+                "libgsl",
                 "liblog",
                 "libc++",
                 "libc",
